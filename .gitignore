@@ -1,0 +1,30 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# C++
+*.o
+*.exe
+*.out
+a.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal notes
+personal_notes/
+draft/
